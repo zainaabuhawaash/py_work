@@ -5,15 +5,15 @@ MIN_LENGTH = 12
 username = input("Username: ")
 password = input("New password: ")
 
-# Syntax error 
+# Bug 1: Syntax error 
 if len(password) < MIN_LENGTH:
     print("- Too short.")
 
-#Semantic error
+#Bug 2:  Semantic error
 if password == username:
     print("- Same as the username.")
 
-#Semantic errors
+#Bug 3:  Semantic errors
 if len(password) >= 16:
     strength = "long"
 elif len(password) >= MIN_LENGTH:
