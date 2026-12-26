@@ -20,7 +20,7 @@ def ip_problem(address):
 
 def main():
     address = input("IPv4 address: ").strip()
-    print(f"ipv4 address: {address}")
+    print(f"IPv4 address: {address}")
     problem = ip_problem(address)
     if problem == "":
         print(f"{address} is valid.")
